@@ -1,0 +1,7 @@
+pygame>=2.0.0
+neat-python>=0.92
+numpy>=1.19
+pickle5; python_version < '3.8'
+networkx
+matplotlib
+graphviz
